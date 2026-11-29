@@ -18,9 +18,9 @@ export function Certifications() {
               </div>
               <div className="flex-1">
                 <h3 className="text-[15px] font-semibold text-geist-fg">{cert.name}</h3>
-                <p className="text-[13px] text-geist-fg-tertiary mt-0.5">{cert.date}</p>
-                <p className="text-[14px] text-geist-fg-secondary mt-2 leading-relaxed">{cert.description}</p>
-                {cert.link && (
+                {cert.date && <p className="text-[13px] text-geist-fg-tertiary mt-0.5">{cert.date}</p>}
+                {cert.description && <p className="text-[14px] text-geist-fg-secondary mt-2 leading-relaxed">{cert.description}</p>}
+                {cert.link && cert.link !== 'YOUR_LINK_HERE' && (
                   <a href={cert.link} target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-[13px] font-medium text-geist-accent hover:underline">
                     View Certificate ↗
                   </a>

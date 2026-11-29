@@ -19,7 +19,7 @@ export function Awards() {
                 <h3 className="text-[14px] font-semibold text-geist-fg">{item.award}</h3>
                 <p className="text-[12px] text-geist-fg-tertiary mt-0.5">{item.year}</p>
                 <p className="text-[13px] text-geist-fg-secondary mt-1.5 leading-relaxed">{item.detail}</p>
-                {item.link && (
+                {item.link && item.link !== 'YOUR_LINK_HERE' && (
                   <a href={item.link} target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-[13px] font-medium text-geist-accent hover:underline">
                     View Award ↗
                   </a>

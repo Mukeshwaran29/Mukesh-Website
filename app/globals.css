@@ -49,7 +49,11 @@
   }
 
   .geist-card {
-    @apply bg-geist-bg border border-geist-border rounded-geist p-6 md:p-8;
+    @apply bg-geist-bg border border-geist-border rounded-geist p-6 md:p-8 transition-all duration-200 ease-out;
+  }
+
+  .geist-card:hover {
+    @apply border-geist-border-hover shadow-sm -translate-y-0.5;
   }
 
   .geist-link {

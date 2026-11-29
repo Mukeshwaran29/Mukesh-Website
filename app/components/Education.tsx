@@ -14,9 +14,9 @@ export function Education() {
               <p className="text-[14px] text-geist-fg-secondary mt-0.5">{item.school}</p>
             </div>
             <div className="flex items-center gap-3 text-[13px] text-geist-fg-tertiary">
-              <span>{item.year}</span>
-              <span className="w-[1px] h-3 bg-geist-border" />
-              <span>{item.grade}</span>
+              {item.year && <span>{item.year}</span>}
+              {item.year && item.grade && <span className="w-[1px] h-3 bg-geist-border" />}
+              {item.grade && <span>{item.grade}</span>}
             </div>
           </div>
         ))}
