@@ -201,7 +201,7 @@ export const certifications = {
       name: "Microsoft Certified – Azure Fundamentals",
       date: "",
       description: "",
-      link: "YOUR_LINK_HERE",
+      link: "https://learn.microsoft.com/api/credentials/share/en-in/Mukeshwarans/1C71FD25964D4697?sharingId=52B412DCD023E74",
     },
   ],
 };
@@ -222,10 +222,25 @@ export const projects = {
 export const awards = {
   title: "Awards & Recognition",
   items: [
-    { award: "Ace Innovator Award", year: "2025", detail: "Acuity Analytics", link: "YOUR_LINK_HERE" },
+    {
+      award: "Ace Innovator Award",
+      year: "2025",
+      detail: "Acuity Analytics",
+      link: "https://www.linkedin.com/posts/mukeshwarans_gratitude-innovation-share-7303416763994583041-eROl/?utm_source=share&utm_medium=member_desktop&rcm=ACoAACErq68BTr9Y_1_ZmZH6GKcNye9Vihjf_AY",
+    },
     { award: "Process Improvement Award", year: "2025", detail: "T. Rowe Price", link: "YOUR_LINK_HERE" },
-    { award: "1st Runner Up place in Copilot AI agent for enterprise workflows and Prompt Engineering", year: "Feb 2026", detail: "Acuity Analytics", link: "YOUR_LINK_HERE" },
-    { award: "Associate of the Quarter", year: "Q1 2025", detail: "Acuity Knowledge Partners", link: "YOUR_LINK_HERE" },
+    {
+      award: "1st Runner Up place in Copilot AI agent for enterprise workflows and Prompt Engineering",
+      year: "Feb 2026",
+      detail: "Acuity Analytics",
+      link: "https://drive.google.com/file/d/1wZT4rZ8huyFHkLDnEOBZU4061ExuLCrd/view?usp=sharing",
+    },
+    {
+      award: "Associate of the Quarter",
+      year: "Q1 2025",
+      detail: "Acuity Knowledge Partners",
+      link: "https://drive.google.com/file/d/1B2i_mH-vBu73TnJbxIJBSiNZUWGBRH5s/view?usp=drive_link",
+    },
   ],
 };
 
