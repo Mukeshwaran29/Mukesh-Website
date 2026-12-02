@@ -45,7 +45,7 @@ export function Hero() {
               </a>
               <a
                 href={hero.cta.secondary.href}
-                className="inline-flex items-center h-11 px-5 text-[14px] font-medium border border-white/20 bg-white/[0.04] backdrop-blur-md rounded-geist text-geist-fg hover:border-white/40 hover:shadow-[0_0_24px_rgba(255,255,255,0.22)] transition-all duration-150"
+                className="inline-flex items-center h-11 px-5 text-[14px] font-medium border border-geist-border-hover bg-geist-bg-secondary/60 backdrop-blur-md rounded-geist text-geist-fg hover:border-geist-fg/40 hover:shadow-[0_0_24px_rgba(255,255,255,0.22)] transition-all duration-150"
               >
                 {hero.cta.secondary.label}
               </a>
