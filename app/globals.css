@@ -2,20 +2,50 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --color-bg: #09090B;
+  --color-bg-secondary: #111217;
+  --color-fg: #FAFAFA;
+  --color-fg-secondary: #B4B8C5;
+  --color-fg-tertiary: #7B8191;
+  --color-border: rgba(255, 255, 255, 0.10);
+  --color-border-hover: rgba(255, 255, 255, 0.22);
+  --card-surface: rgba(17, 18, 23, 0.72);
+  --card-rim: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  --spotlight-color: rgba(255, 255, 255, 0.12);
+}
+
+html.light {
+  --color-bg: #FFFFFF;
+  --color-bg-secondary: #FAFAFA;
+  --color-fg: #171717;
+  --color-fg-secondary: #4D4D4D;
+  --color-fg-tertiary: #6B7280;
+  --color-border: rgba(0, 0, 0, 0.08);
+  --color-border-hover: rgba(0, 0, 0, 0.18);
+  --card-surface: rgba(255, 255, 255, 0.85);
+  --card-rim: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --spotlight-color: rgba(254, 80, 0, 0.06);
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    background-color: var(--color-bg);
+    color: var(--color-fg);
   }
 
   body {
     @apply bg-geist-bg text-geist-fg font-sans;
     font-feature-settings: "cv01", "cv02", "cv03", "cv04";
+    overflow-x: hidden;
   }
 
   ::selection {
-    @apply bg-geist-accent-bg text-geist-accent;
+    background-color: #FE5000;
+    color: #FFFFFF;
   }
 }
 
@@ -29,7 +59,7 @@
   }
 
   .heading-1 {
-    @apply font-sans text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tightest leading-[1.05];
+    @apply font-sans text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] font-semibold tracking-tightest leading-[1.06];
   }
 
   .heading-2 {
@@ -48,15 +78,38 @@
     @apply text-sm leading-relaxed text-geist-fg-tertiary;
   }
 
-  .geist-card {
-    @apply bg-geist-bg border border-geist-border rounded-geist p-6 md:p-8 transition-all duration-200 ease-out;
+  .geist-card,
+  .seismic-card-3d {
+    background: var(--card-surface);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--card-rim);
+    @apply rounded-geist p-6 md:p-8 transition-all duration-200 ease-out relative overflow-hidden;
   }
 
-  .geist-card:hover {
-    @apply border-geist-border-hover shadow-sm -translate-y-0.5;
+  .seismic-card-3d:hover {
+    border-color: var(--color-border-hover);
+    box-shadow: var(--card-rim), 0 0 28px -6px rgba(254, 80, 0, 0.18), 0 12px 32px -10px rgba(0, 0, 0, 0.45);
   }
 
   .geist-link {
     @apply text-geist-accent hover:text-geist-accent-hover transition-colors duration-150;
   }
+}
+
+.hero-ambient-white {
+  background: radial-gradient(ellipse 65% 45% at 50% -5%, rgba(255, 255, 255, 0.14), transparent 70%);
+}
+
+.hero-ambient-orange {
+  background: radial-gradient(circle 420px at 78% 28%, rgba(254, 80, 0, 0.20), transparent 70%);
+}
+
+html.light .hero-ambient-white {
+  background: radial-gradient(ellipse 65% 45% at 50% -5%, rgba(254, 80, 0, 0.06), transparent 70%);
+}
+
+html.light .hero-ambient-orange {
+  background: radial-gradient(circle 420px at 78% 28%, rgba(254, 80, 0, 0.09), transparent 70%);
 }
